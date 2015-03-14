@@ -1,4 +1,5 @@
 ## getting started
+http://docs.docker.com/installation/mac/
 
 ## 2015-03-14 run command
 ```
